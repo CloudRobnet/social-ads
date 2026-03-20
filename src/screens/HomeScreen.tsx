@@ -129,25 +129,6 @@ export default function HomeScreen() {
               <Text style={styles.actionLabel}>Galeria</Text>
             </TouchableOpacity>
 
-            <TouchableOpacity 
-              style={styles.actionButton} 
-              onPress={() => {
-                setCampaign({
-                  produto: 'Pet Shop Delivery',
-                  beneficio: 'Ganhe um brinde na 10ª lavagem',
-                  objecao: 'Não tenho tempo de levar',
-                  publico: 'Donos de Pet',
-                  contexto: 'Ambiente residencial feliz',
-                  tom: 'urgente e direto'
-                });
-                setSelectedImage('https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?w=800');
-              }}
-            >
-              <View style={[styles.iconCircle, { backgroundColor: Colors.textMuted }]}>
-                <RefreshCw size={24} color={Colors.white} />
-              </View>
-              <Text style={styles.actionLabel}>Exemplo IA</Text>
-            </TouchableOpacity>
           </View>
         </View>
 
